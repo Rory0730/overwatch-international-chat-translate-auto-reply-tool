@@ -1,0 +1,6 @@
+Pillow
+requests
+pytesseract
+pynput
+pyttsx3
+openai
